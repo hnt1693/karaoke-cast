@@ -1,5 +1,5 @@
 {
  "kid": 1,
- "payload": "{\"minVersion\":0,\"premiumVersion\":false,\"seq\":3,\"waitSeconds\":8}",
- "sig": "MEUCICl3EUS+qVXkGWLQtlae8P13HRzOLsS4yFwsQPTSwMT7AiEAme788ZW0esZENvn27ScYhilUP34tYby25iFlDRC6SZs="
+ "payload": "{\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":4,\"waitSeconds\":8}",
+ "sig": "MEUCIQCc3S4YVJTvuic8/YIy2dfhjD+QLOqEG+4ZJgJXcyoOlgIgW+uYvDBdBOCyDv0DNxQMCl9ePNkiXYFGXQKKg5gq5MU="
 }
