@@ -1,5 +1,5 @@
 {
  "kid": 1,
- "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"a87d92166df6e246f26d6322c89915acaab93ca4e44f49b992f583806ead24df\",\"apkSize\":4737790,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.52/KaraokeCast-2.52-release.apk\",\"changelog\":\"B\\u1ea3n th\\u1eed nghi\\u1ec7m c\\u1eadp nh\\u1eadt t\\u1ef1 \\u0111\\u1ed9ng\",\"latestVersionCode\":64,\"latestVersionName\":\"2.52\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":5,\"waitSeconds\":8}",
- "sig": "MEUCIQCb4jLUYVYz3iVYwOORxCiZyOUXP2vbwofXHyzjkcqW3gIgFJVae/96kl/jOBiIvbDAWLonJGS/S2yE8hDd0VFqKh8="
+ "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"8273d12243faee103fec2a21587558772d248d380d21de3b2c4ac0162a3e0b1a\",\"apkSize\":4738106,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.51/KaraokeCast-2.51-release.apk\",\"changelog\":\"Fix loader\",\"latestVersionCode\":63,\"latestVersionName\":\"2.51\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":6,\"waitSeconds\":8}",
+ "sig": "MEYCIQDw0x9FIusdCrr+gD+9mCq2D9XD0bvFpceXVp24vLg2fwIhAPfsdQf3Co8HtVVRHUiMfO7U0mCAlazVVF6UUUMxWDPO"
 }
