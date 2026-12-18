@@ -1,5 +1,5 @@
 {
  "kid": 1,
- "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"c494801078515104961ab91a02fa20f1340c08aee930b633256772f95665e549\",\"apkSize\":4738010,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.54/KaraokeCast-2.54-release.apk\",\"changelog\":\"fix l\\u1ed7i li\\u00ean quan \\u0111\\u1ebfn UI ph\\u00e1t g\\u00e2y hi\\u1ec3u nh\\u1ea7m cho ng\\u01b0\\u1eddi d\\u00f9ng\",\"latestVersionCode\":66,\"latestVersionName\":\"2.54\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":8,\"waitSeconds\":8}",
- "sig": "MEYCIQCJGm+XjJLrj0O9PHhL55N8LzTVDvprmoHNGFk7IEMOawIhAO01EzcxsPuF/MO/9i7merCJc76DI+Ki6bTFGQyHzQfp"
+ "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"7f33c689504ba9dc4c19b854cd6f63d9afb5a0c6dc680e6590953d3dcffe1bd8\",\"apkSize\":4738354,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.55/KaraokeCast-2.55-release.apk\",\"changelog\":\"Fix bug khi ph\\u00e1t nh\\u1ea1c tr\\u00ean thi\\u1ebft b\\u1ecb\",\"latestVersionCode\":67,\"latestVersionName\":\"2.55\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":9,\"waitSeconds\":8}",
+ "sig": "MEYCIQDC2P6XvWovg8uOiB83L5lbH95g9M9WyioTVEHJyRugSgIhAOoYUxk62r1vds+y1cn9MvZVqboQs7CyObuwxphjuXc8"
 }
