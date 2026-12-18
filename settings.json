@@ -1,5 +1,5 @@
 {
  "kid": 1,
- "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"8aebd79418eda05ec617cf56e8ddb998645f7e6393f64ef7fa4ca965bbb11f38\",\"apkSize\":4738106,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.53/KaraokeCast-2.53-release.apk\",\"changelog\":\"Fix loader, c\\u1eadp nh\\u1eadt t\\u1ef1 \\u0111\\u1ed9ng\",\"latestVersionCode\":65,\"latestVersionName\":\"2.53\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":7,\"waitSeconds\":8}",
- "sig": "MEUCIHIC59eiiCRd8gqbWS33n3FL3UOidQ/3VfZQSYabaMFEAiEA5lhBXwkUf3x/i87/5ow+b9FujaowOuTov9jhuUc3l/U="
+ "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"c494801078515104961ab91a02fa20f1340c08aee930b633256772f95665e549\",\"apkSize\":4738010,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.54/KaraokeCast-2.54-release.apk\",\"changelog\":\"fix l\\u1ed7i li\\u00ean quan \\u0111\\u1ebfn UI ph\\u00e1t g\\u00e2y hi\\u1ec3u nh\\u1ea7m cho ng\\u01b0\\u1eddi d\\u00f9ng\",\"latestVersionCode\":66,\"latestVersionName\":\"2.54\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":8,\"waitSeconds\":8}",
+ "sig": "MEYCIQCJGm+XjJLrj0O9PHhL55N8LzTVDvprmoHNGFk7IEMOawIhAO01EzcxsPuF/MO/9i7merCJc76DI+Ki6bTFGQyHzQfp"
 }
