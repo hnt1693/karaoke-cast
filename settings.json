@@ -1,5 +1,5 @@
 {
  "kid": 1,
- "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"7f33c689504ba9dc4c19b854cd6f63d9afb5a0c6dc680e6590953d3dcffe1bd8\",\"apkSize\":4738354,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.55/KaraokeCast-2.55-release.apk\",\"changelog\":\"Fix bug khi ph\\u00e1t nh\\u1ea1c tr\\u00ean thi\\u1ebft b\\u1ecb\",\"latestVersionCode\":67,\"latestVersionName\":\"2.55\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":9,\"waitSeconds\":8}",
- "sig": "MEYCIQDC2P6XvWovg8uOiB83L5lbH95g9M9WyioTVEHJyRugSgIhAOoYUxk62r1vds+y1cn9MvZVqboQs7CyObuwxphjuXc8"
+ "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"ff31871e8e18c504770bae54273e8b894f8883a83e49b97985455e0a7c4eab06\",\"apkSize\":4739878,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.56/KaraokeCast-2.56-release.apk\",\"changelog\":\"Th\\u00eam ch\\u1ee9c n\\u0103ng ch\\u1ecdn lo\\u1ea1i tivi khi k\\u1ebft n\\u1ed1i\",\"latestVersionCode\":68,\"latestVersionName\":\"2.56\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":10,\"waitSeconds\":8}",
+ "sig": "MEQCIDbaoDE9GmezxuLwZArtkyevF5zBE9J/Oaa0wycdnB5jAiBFcXFQOJLBcNHm/VrHnHDeIdC7SoPOd60q0T8XLLRNuA=="
 }
