@@ -1,5 +1,5 @@
 {
  "kid": 1,
- "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"ea91cedb14dcdc9f0ce11afd87a884b26ecd44eb67d99e8af0bce2dc97cd1382\",\"apkSize\":4748466,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.58/KaraokeCast-2.58-release.apk\",\"changelog\":\"fix l\\u00f4i wifi sleep\",\"latestVersionCode\":70,\"latestVersionName\":\"2.58\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":12,\"waitSeconds\":8}",
- "sig": "MEUCIQDKwDwOkdRzn7QnWKYIFaOsvHvlGPApaICs8dbNeit0ygIgfuOymqn67YNtxkov5eSi70D+W6nRE+24NwWlILW1d3Y="
+ "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"e99072a4dc63b036fc17dd186ed2fff99f28706bea56db7e3b76c3770f2323da\",\"apkSize\":4749582,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.59/KaraokeCast-2.59-release.apk\",\"changelog\":\"fix l\\u1ed7i li\\u00ean quan \\u0111\\u1ebfn ch\\u1ebf \\u0111\\u1ed9 ti\\u1ebft ki\\u00eam pin\",\"latestVersionCode\":71,\"latestVersionName\":\"2.59\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":13,\"waitSeconds\":8}",
+ "sig": "MEYCIQCtsYk/Cov/m7alrzlHkvHp24N7Sul1nK+2xwJRD1PryQIhAIwRCUbiDtArDqAIxbT88q2J0mFZTTAoMWUaHX2QoRoL"
 }
