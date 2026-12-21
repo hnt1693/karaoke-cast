@@ -1,5 +1,5 @@
 {
  "kid": 1,
- "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"e99072a4dc63b036fc17dd186ed2fff99f28706bea56db7e3b76c3770f2323da\",\"apkSize\":4749582,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.59/KaraokeCast-2.59-release.apk\",\"changelog\":\"fix l\\u1ed7i li\\u00ean quan \\u0111\\u1ebfn ch\\u1ebf \\u0111\\u1ed9 ti\\u1ebft ki\\u00eam pin\",\"latestVersionCode\":71,\"latestVersionName\":\"2.59\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":13,\"waitSeconds\":8}",
- "sig": "MEYCIQCtsYk/Cov/m7alrzlHkvHp24N7Sul1nK+2xwJRD1PryQIhAIwRCUbiDtArDqAIxbT88q2J0mFZTTAoMWUaHX2QoRoL"
+ "payload": "{\"apkPackage\":\"com.karaoke.cast\",\"apkSha256\":\"f0a4ea437d4cc57fc36ab63ff384392197e6b77f10fafd6910050a657d9c2840\",\"apkSize\":4750990,\"apkUrl\":\"https://github.com/hnt1693/karaoke-cast/releases/download/v2.60/KaraokeCast-2.60-release.apk\",\"changelog\":\"Fix t\\u00ednh n\\u0103ng reconnect khi app b\\u1ecb crash\",\"latestVersionCode\":72,\"latestVersionName\":\"2.60\",\"minVersion\":0,\"premiumLimitMinutes\":90,\"premiumVersion\":false,\"seq\":14,\"waitSeconds\":8}",
+ "sig": "MEYCIQCmrBPDOetTNxwBgS6+1t6/LShkkRIckPAvIFaBOsgYdwIhAN5h/5gBofcp4hmhBJ0Pyzzlua7TqApWj2Qp/+rrdwr7"
 }
